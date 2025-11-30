@@ -1,0 +1,13 @@
+# Data directory
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.python-version
+*.egg-info/
+
+# Node.js
+slides/node_modules/
+slides/package-lock.json

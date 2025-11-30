@@ -1,0 +1,13 @@
+{
+  "name": "shrinkage-slides",
+  "version": "0.1.0",
+  "description": "Beta-Binomial batting average slides",
+  "private": true,
+  "scripts": {
+    "build": "marp --html slides.md -o index.html",
+    "watch": "marp --html -w slides.md -o index.html"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.0.0"
+  }
+}
