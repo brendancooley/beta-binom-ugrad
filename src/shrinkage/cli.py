@@ -48,7 +48,7 @@ def fetch_names(
 def generate_tables(
     year: int = typer.Argument(..., help="Season year to analyze"),
     data_dir: Path = typer.Option(Path("data"), help="Directory containing data files"),
-    output_dir: Path = typer.Option(Path("slides/tables"), help="Output directory for tables"),
+    output_dir: Path = typer.Option(Path("docs/tables"), help="Output directory for tables"),
     n_players: int = typer.Option(8, help="Number of top players to show"),
     min_at_bats: int = typer.Option(1, help="Minimum at-bats to qualify"),
     alpha: float = typer.Option(85.0, help="Prior hits parameter"),
@@ -122,9 +122,9 @@ def generate_tables(
 @app.command()
 def build_slides(
     year: int = typer.Argument(..., help="Season year"),
-    tables_dir: Path = typer.Option(Path("slides/tables"), help="Directory containing table files"),
-    template: Path = typer.Option(Path("slides/slides.md"), help="Slides template file"),
-    output: Path = typer.Option(Path("slides/slides.md"), help="Output slides file"),
+    tables_dir: Path = typer.Option(Path("docs/tables"), help="Directory containing table files"),
+    template: Path = typer.Option(Path("docs/slides.md"), help="Slides template file"),
+    output: Path = typer.Option(Path("docs/slides.md"), help="Output slides file"),
 ):
     """Build final slides by inserting tables into template."""
     typer.echo(f"Building slides for {year} season...")

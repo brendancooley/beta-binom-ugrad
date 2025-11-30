@@ -40,7 +40,7 @@ just build-slides 2025   # Insert tables and build HTML with Marp
 
 ## GitHub Pages
 
-The `slides/` directory contains the presentation and can be configured as the GitHub Pages source.
+The `docs/` directory contains the presentation and is configured as the GitHub Pages source.
 
 ## CLI
 

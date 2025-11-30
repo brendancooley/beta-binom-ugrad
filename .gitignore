@@ -9,5 +9,5 @@ __pycache__/
 *.egg-info/
 
 # Node.js
-slides/node_modules/
-slides/package-lock.json
+docs/node_modules/
+docs/package-lock.json
